@@ -10,7 +10,7 @@ You should get the following information from the administrator to begin working
 | CLIENT_PASS | Password for Client authentication in Payment Platform (used for calculating hash parameter) |
 | PAYMENT_URL | URL to request the Payment Platform | 
 
-Where to get this information? Follow the [introduction guide](https://github.com/EdfaPgSa/EdfaPg-android-sdk/wiki/Introduction).
+Where to get this information? Follow the [introduction guide](https://github.com/edfapay/edfa-pg-android-sdk-code/wiki/Introduction).
 
 ## 2. Android Setup
 
@@ -69,6 +69,6 @@ override fun onCreate() {
 
 2. In case the SDK is not initialized the `EdfaPgSdkIsNotInitializedException` will be thrown.
 
-3. To use the testing environment, please use [test cards](https://github.com/EdfaPgSa/EdfaPg-android-sdk/wiki/Testing).
+3. To use the testing environment, please use [test cards](https://github.com/edfapay/edfa-pg-android-sdk-code/wiki/Testing).
 
-#### [Go to Adapters](https://github.com/EdfaPgSa/EdfaPg-android-sdk/wiki/Adapters)
+#### [Go to Adapters](https://github.com/edfapay/edfa-pg-android-sdk-code/wiki/Adapters)

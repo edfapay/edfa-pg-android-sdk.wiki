@@ -39,4 +39,4 @@ This card number and card expiration date must be used for testing unsuccessful 
 - Response on VERIFY request: "action": "SALE", "result": "REDIRECT", "status": "3DS".
 - After return from ACS: "action": "SALE", "result": "DECLINED", "status": "DECLINED".
 
-#### [Go to Home](https://github.com/EdfaPgSa/EdfaPg-android-sdk/wiki)
+#### [Go to Home](https://github.com/edfapay/edfa-pg-android-sdk-code/wiki)

@@ -24,7 +24,7 @@ Basically, it is a `sealed class` with the different types of a result model ins
 
 ### 4. `EdfaPgError`
 
-The payment error data model. [Read more about errors](https://github.com/EdfaPgSa/EdfaPg-android-sdk/wiki/Errors).
+The payment error data model. [Read more about errors](https://github.com/edfapay/edfa-pg-android-sdk-code/wiki/Errors).
 
 ## Request
 
@@ -39,7 +39,7 @@ The payment error data model. [Read more about errors](https://github.com/EdfaPg
 
 Before the request, a card will be automatically validated and formatted.
 
-To use the testing environment, please use [test cards](https://github.com/EdfaPgSa/EdfaPg-android-sdk/wiki/Testing).
+To use the testing environment, please use [test cards](https://github.com/edfapay/edfa-pg-android-sdk-code/wiki/Testing).
 
 ### 2. `EdfaPgRecurringOptions`
 
@@ -95,4 +95,4 @@ Hash is signature rule used either to validate your requests to payment platform
 - `md5(strtoupper(strrev(email).CLIENT_PASS.strrev(substr(card_number,0,6).substr(card_number,-4))))`
 - `md5(strtoupper(strrev(email).CLIENT_PASS.trans_id.strrev(substr(card_number,0,6).substr(card_number,-4))))`
 
-#### [Go to Errors](https://github.com/EdfaPgSa/EdfaPg-android-sdk/wiki/Errors)
+#### [Go to Errors](https://github.com/edfapay/edfa-pg-android-sdk-code/wiki/Errors)

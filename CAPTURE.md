@@ -6,7 +6,7 @@ CAPTURE request is used to submit previously authorized transaction (created by 
 
 Hold funds will be transferred to Merchants account. 
 
-![](https://github.com/EdfaPgSa/EdfaPg-android-sdk/blob/master/media/capture.gif)
+![](https://github.com/edfapay/edfa-pg-android-sdk-code/blob/master/media/capture.gif)
 
 ## CAPTURE
 
@@ -61,4 +61,4 @@ fun execute(
 | `EdfaPgCaptureResult.Success` | success result. |
 | `EdfaPgCaptureResult.Decline` | result with the decline reason. |
 
-#### [Go to CREDITVOID](https://github.com/EdfaPgSa/EdfaPg-android-sdk/wiki/CREDITVOID)
+#### [Go to CREDITVOID](https://github.com/edfapay/edfa-pg-android-sdk-code/wiki/CREDITVOID)

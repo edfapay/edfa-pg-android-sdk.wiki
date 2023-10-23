@@ -13,7 +13,7 @@ If you want to make AUTH transaction, you need to use parameter auth with value 
 
 If you want to send a payment for the specific sub-account (channel), you need to use channel_id, that specified in your Payment Platform account settings. 
 
-![](https://github.com/EdfaPgSa/EdfaPg-android-sdk/blob/master/media/sale.gif)
+![](https://github.com/edfapay/edfa-pg-android-sdk-code/blob/master/media/sale.gif)
 
 ## SALE
 
@@ -54,4 +54,4 @@ If your account supports 3D-Secure, transaction result will be sent to your Noti
 | `EdfaPgSaleResult.Recurring` | result with the recurring parameters. |
 | `EdfaPgSaleResult.Secure3D` | result with the redirect parameters. |
 
-#### [Go to CAPTURE](https://github.com/EdfaPgSa/EdfaPg-android-sdk/wiki/CAPTURE)
+#### [Go to CAPTURE](https://github.com/edfapay/edfa-pg-android-sdk-code/wiki/CAPTURE)

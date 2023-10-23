@@ -22,7 +22,7 @@ You should get the following information from the administrator to begin working
 | CLIENT_PASS | Password for Client authentication in Payment Platform (used for calculating hash parameter) |
 | PAYMENT_URL | URL to request the Payment Platform | 
 
-What to do with this information? Follow the [setup guide](https://github.com/EdfaPgSa/EdfaPg-android-sdk/wiki/Setup).
+What to do with this information? Follow the [setup guide](https://github.com/edfapay/edfa-pg-android-sdk-code/wiki/Setup).
 
 ## 2. Brief description of the interaction with Payment Platform 
 
@@ -70,4 +70,4 @@ Status – actual status of transaction in Payment Platform. Possible statuses a
 | CHARGEBACK | Transaction for which chargeback was made |
 | DECLINED | Not successful transaction |
 
-#### [Go to Setup](https://github.com/EdfaPgSa/EdfaPg-android-sdk/wiki/Setup)
+#### [Go to Setup](https://github.com/edfapay/edfa-pg-android-sdk-code/wiki/Setup)

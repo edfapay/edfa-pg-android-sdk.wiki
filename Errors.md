@@ -127,4 +127,4 @@ This page describes the EdfaPg Android SDK Error Models.
 }
 ```
 
-#### [Go to Testing](https://github.com/EdfaPgSa/EdfaPg-android-sdk/wiki/Testing)
+#### [Go to Testing](https://github.com/edfapay/edfa-pg-android-sdk-code/wiki/Testing)

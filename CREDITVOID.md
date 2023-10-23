@@ -8,7 +8,7 @@ CREDITVOID request is used to complete both REFUND and REVERSAL transactions:
 - REFUND transaction is used to return funds to card account, previously submitted by SALE or CAPTURE transactions.  
   
 
-![](https://github.com/EdfaPgSa/EdfaPg-android-sdk/blob/master/media/creditvoid.gif)
+![](https://github.com/edfapay/edfa-pg-android-sdk-code/blob/master/media/creditvoid.gif)
 
 ## CREDITVOID 
 
@@ -62,4 +62,4 @@ fun execute(
 |-|-|
 | `EdfaPgCreditvoidResult.Success` | success result. |
 
-#### [Go to GET_TRANS_STATUS](https://github.com/EdfaPgSa/EdfaPg-android-sdk/wiki/GET_TRANS_STATUS)
+#### [Go to GET_TRANS_STATUS](https://github.com/edfapay/edfa-pg-android-sdk-code/wiki/GET_TRANS_STATUS)

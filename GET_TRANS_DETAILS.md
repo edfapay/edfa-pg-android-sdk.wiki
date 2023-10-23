@@ -4,7 +4,7 @@ This page describes the EdfaPg Android SDK GET_TRANS_DETAILS Adapter.
 
 Gets all history of transactions by the order.
 
-![](https://github.com/EdfaPgSa/EdfaPg-android-sdk/blob/master/media/get-trans-details.gif)
+![](https://github.com/edfapay/edfa-pg-android-sdk-code/blob/master/media/get-trans-details.gif)
 
 ## GET_TRANS_DETAILS
 
@@ -53,4 +53,4 @@ fun execute(
 |-|-|
 | `EdfaPgGetTransactionDetailsResult.Success` | success result. |
 
-#### [Go to RECURRING_SALE](https://github.com/EdfaPgSa/EdfaPg-android-sdk/wiki/RECURRING_SALE)
+#### [Go to RECURRING_SALE](https://github.com/edfapay/edfa-pg-android-sdk-code/wiki/RECURRING_SALE)
