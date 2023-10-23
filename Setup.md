@@ -22,13 +22,13 @@ The EdfaPg Android SDK supports two initialization methods: explicit and implici
 
 ```xml
 <meta-data
-    android:name="com.EdfaPg.sdk.CLIENT_KEY"
+    android:name="com.edfapaygw.sdk.CLIENT_KEY"
     android:value="merchant-client-key" />
 <meta-data
-    android:name="com.EdfaPg.sdk.CLIENT_PASS"
+    android:name="com.edfapaygw.sdk.CLIENT_PASS"
     android:value="merchant-client-pass" />
 <meta-data
-    android:name="com.EdfaPg.sdk.PAYMENT_URL"
+    android:name="com.edfapaygw.sdk.PAYMENT_URL"
     android:value="merchant-payment-url" />
 ```
 
