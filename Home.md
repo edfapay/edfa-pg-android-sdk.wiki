@@ -1,4 +1,4 @@
-Welcome to the EdfaPg Android SKD Wiki.
+Welcome to the EdfaPg Android SDK Wiki.
 
 The Wiki consists of sections:
 
